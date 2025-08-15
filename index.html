@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rnasaks Project Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #eaeaea;
+        }
+
+        /* Snowfall Effect */
+.snowflake {
+    position: fixed;
+    top: -10px;
+    z-index: 9999;
+    color: #e00808;
+    font-size: 1em;
+    pointer-events: none;
+    animation: snow 10s linear infinite;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes snow {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
+
+
+        header {
+            background-color: #222;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #ffcc00;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            display: inline;
+        }
+
+        nav ul li a {
+            color: #ffcc00;
+            text-decoration: none;
+            font-size: 1.2em;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ff6600;
+        }
+
+        .project-cards {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #333;
+            border-radius: 10px;
+            text-align: center;
+            padding: 15px;
+            width: 100%;
+            max-width: 300px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .card h2 {
+            margin: 15px 0 10px;
+            font-size: 1.5em;
+            color: #ffcc00;
+        }
+
+        .card p {
+            font-size: 1em;
+            margin: 0;
+            color: #ccc;
+        }
+
+        .card a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            nav ul li a {
+                font-size: 1em;
+            }
+
+            .card h2 {
+                font-size: 1.2em;
+            }
+
+            .card p {
+                font-size: 0.9em;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 10px;
+            }
+
+            header h1 {
+                font-size: 1.5em;
+            }
+
+            nav ul {
+                gap: 10px;
+            }
+
+            nav ul li a {
+                font-size: 0.9em;
+            }
+
+            .card {
+                padding: 10px;
+                max-width: 100%;
+            }
+
+            .card h2 {
+                font-size: 1em;
+            }
+
+            .card p {
+                font-size: 0.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rnasaks Project Store</h1>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Web Project</a></li>
+                <li><a href="https://rnasaks.netlify.app/">Developer</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="project-cards">
+            <div class="card">
+                <a href='/Rnasaks/location.html'>
+                    <img src="/images/10.jfif" alt="Location">
+                    <h2>Location Hack</h2>
+                    <p>Easy to hack anyone's live location</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='/Rnasaks/camera.html'>
+                    <img src="/images/camerahack.jfif" alt="Camera Hack">
+                    <h2>Camera Hack</h2>
+                    <p>Easy to hack anyone's photos and videos</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='/Rnasaks/keylogger.html'>
+                    <img src="/images/keylogger.jfif" alt="Keylogger">
+                    <h2>Keylogger</h2>
+                    <p>Capture keystrokes to monitor activity</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='https://t.ly/'>
+                    <img src="/images/short url.jfif" alt="Short url">
+                    <h2>Short url</h2>
+                    <p>Shorten any URL with easy</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='/rnasaks/sms boomber.html'>
+                    <img src="/images/smsboom.jfif" alt="SMS Bomber">
+                    <h2>SMS Bomber</h2>
+                    <p>A powerful SMS and email bomber app</p>
+                    
+                </a>
+            </div>
+            <div class="card">
+                <a href='rnasaks/device.html'>
+                    <img src="/images/18.jfif" alt="Phishing">
+                    <h2>Device Info Hack</h2>
+                    <p>Powerful device info hack script</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='/rnasaks/gmail.html'>
+                    <img src="/images/gmailp.jpg" alt="Gmail Phishing">
+                    <h2>Gmail Phishing</h2>
+                    <p>Easy to hack gmail with phishing link</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='/rnasaks/facebook.html'>
+                    <img src="/images/facebookp.jpeg" alt="Facebook Hack">
+                    <h2>Facebook Phishing Hack</h2>
+                    <p>Easy to hack facebook with phishing link</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='https://rnasaks.lovestoblog.com/bkash.html'>
+                    <img src="/images/bkashnagad.jpeg" alt="Bkash">
+                    <h2>Bkash Fake SS</h2>
+                    <p>Generate realistic-looking Bkash transaction screenshots for testing or entertainment purposes.</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='https://rnasaks.lovestoblog.com/rnasaks/nagad.html'>
+                    <img src="/images/bkashnagad.jpeg" alt="Nagad">
+                    <h2>Nagad Fake SS</h2>
+                    <p>Create fake Nagad money transfer screenshots easily and securely for pranks or demo use.</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='https://nagad-web.vercel.app/'>
+                    <img src="/images/bkashnagad.jpeg" alt="Nagad">
+                    <h2>Nagad phishing</h2>
+                    <p>
+    ⚠️এটি শুধু শিক্ষামূলক উদ্দেশ্যে বানানো হয়েছে। দয়া করে কেউ কারো ক্ষতি করার উদ্দেশ্যে এটি ব্যবহার করবেন না।</p>
+                </a>
+            </div>
+            <div class="card">
+                <a href='/rnasaks/ins.html'>
+                    <img src="/images/ighack.jfif" alt="instagram">
+                    <h2>Instagram Phishing</h2>
+                    <p>Easy to hack instagram with phishing link</p>
+                </a>
+            </div>
+        </section>
+    </main>
+    <script>
+        // JavaScript for Snowfall Effect
+function createSnowflake() {
+    const snowflake = document.createElement('div');
+    snowflake.classList.add('snowflake');
+    snowflake.textContent = '❅';
+    snowflake.style.left = Math.random() * window.innerWidth + 'px';
+    snowflake.style.animationDuration = Math.random() * 3 + 2 + 's'; // Snowflake falling speed
+    snowflake.style.fontSize = Math.random() * 10 + 10 + 'px'; // Snowflake size
+    document.body.appendChild(snowflake);
+
+    // Remove the snowflake after it falls
+    setTimeout(() => {
+        snowflake.remove();
+    }, 5000);
+}
+
+// Create snowflakes at regular intervals
+setInterval(createSnowflake, 200);
+
+// JavaScript for the mobile menu toggle
+const menuIcon = document.querySelector('.menu-icon');
+const navList = document.querySelector('.nav-list');
+
+menuIcon.addEventListener('click', function () {
+    navList.classList.toggle('show');
+    menuIcon.classList.toggle('active');
+});
+
+window.addEventListener('scroll', function () {
+    menuIcon.style.display = 'block';
+});
+
+    </script>
+</body>
+</html>
